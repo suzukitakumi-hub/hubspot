@@ -86,6 +86,12 @@ ALLOWED_SENDERS = {
     "morimune@abitus.co.jp",
     "info+okamura@abitus.co.jp",
     "okamura@abitus.co.jp",
+    "info+sanda@abitus.co.jp",
+    "sanda@abitus.co.jp",
+    "info+kobayashi@abitus.co.jp",
+    "kobayashi.motoki@abitus.co.jp",
+    "info+nagaoka@abitus.co.jp",
+    "nagaoka@abitus.co.jp",
 }
 
 ALLOWED_CPA_OWNER_IDS = {
@@ -98,6 +104,9 @@ ALLOWED_CPA_OWNER_IDS = {
     "83615896",  # 杉山 琉望
     "1182211497",  # 森宗 峻一
     "96680400",  # 岡村 琴衣
+    "996884859",  # 三田 大祐
+    "104223018",  # 小林 幹
+    "80787220",  # 長岡 浩太郎
 }
 
 CPA_OWNER_EMAILS = {
@@ -110,6 +119,9 @@ CPA_OWNER_EMAILS = {
     "83615896": "sugiyama.runo@abitus.co.jp",
     "1182211497": "morimune@abitus.co.jp",
     "96680400": "okamura@abitus.co.jp",
+    "996884859": "sanda@abitus.co.jp",
+    "104223018": "kobayashi.motoki@abitus.co.jp",
+    "80787220": "nagaoka@abitus.co.jp",
 }
 
 DEFAULT_CPA_SLACK_MENTIONS = {
@@ -134,6 +146,9 @@ CPA_OWNER_NAMES = {
     "83615896": "杉山 琉望",
     "1182211497": "森宗 峻一",
     "96680400": "岡村 琴衣",
+    "996884859": "三田 大祐",
+    "104223018": "小林 幹",
+    "80787220": "長岡 浩太郎",
 }
 
 CONTACT_PROPS = [
